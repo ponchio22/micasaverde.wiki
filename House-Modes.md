@@ -1,5 +1,3 @@
-### House Modes
-
 Check for different House modes using the **[House Modes Plugin](https://apps.mios.com/plugin.php?id=7246)**
 
 ***
