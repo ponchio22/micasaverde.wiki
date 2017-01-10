@@ -2,17 +2,9 @@ Check for different House modes using the **[House Modes Plugin](https://apps.mi
 
 ***
 
-**Night Mode**
-```
-local function isNightMode()
-     local modeID = 43
-     local modeType = "urn:micasaverde-com:serviceId:HouseModes1"
-     local mode = luup.variable_get(modeType, "HMode", modeID )
-     return (mode == "3")
-end
-```
+##Home Mode
 
-**Home Mode**
+**Get**
 ```
 local function isHomeMode()
      local modeID = 43
@@ -21,23 +13,71 @@ local function isHomeMode()
      return (mode == "1")
 end
 ```
-
-**Away Mode**
+**Set**
 ```
-local function isHomeMode()
+local function setHomeMode()
+     local modeID = 43
+     local modeType = "urn:micasaverde-com:serviceId:HouseModes1"     
+     luup.call_action(modeType ,"SetHMode", {newHModeValue= "1"}, modeID )
+end
+```
+
+##Away Mode
+
+**Get**
+```
+local function isAwayMode()
      local modeID = 43
      local modeType = "urn:micasaverde-com:serviceId:HouseModes1"
      local mode = luup.variable_get(modeType, "HMode", modeID )
      return (mode == "2")
 end
 ```
-
-**Vacation Mode**
+**Set**
 ```
-local function isHomeMode()
+local function setAwayMode()
+     local modeID = 43
+     local modeType = "urn:micasaverde-com:serviceId:HouseModes1"     
+     luup.call_action(modeType ,"SetHMode", {newHModeValue= "2"}, modeID )
+end
+```
+
+##Night Mode
+
+**Get**
+```
+local function isNightMode()
+     local modeID = 43
+     local modeType = "urn:micasaverde-com:serviceId:HouseModes1"
+     local mode = luup.variable_get(modeType, "HMode", modeID )
+     return (mode == "3")
+end
+```
+**Set**
+```
+local function setNightMode()
+     local modeID = 43
+     local modeType = "urn:micasaverde-com:serviceId:HouseModes1"     
+     luup.call_action(modeType ,"SetHMode", {newHModeValue= "3"}, modeID )
+end
+```
+
+##Vacation Mode
+
+**Get**
+```
+local function isVacationMode()
      local modeID = 43
      local modeType = "urn:micasaverde-com:serviceId:HouseModes1"
      local mode = luup.variable_get(modeType, "HMode", modeID )
      return (mode == "4")
+end
+```
+**Set**
+```
+local function setVacationMode()
+     local modeID = 43
+     local modeType = "urn:micasaverde-com:serviceId:HouseModes1"     
+     luup.call_action(modeType ,"SetHMode", {newHModeValue= "4"}, modeID )
 end
 ```
