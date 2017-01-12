@@ -12,10 +12,11 @@ These can be accessed from any scene
 > Contains the last trip time of any of the movement sensors
 
 ##Scenes
+
+**Check Motion Direction**
+
 This code should be in a scene that runs everytime any sensor gets tripped and determine the direction of the movement. 
-
 Logs the last movement and set the direction of the movement in a variable
-
 
 ```lua
 local tNow = os.time()
