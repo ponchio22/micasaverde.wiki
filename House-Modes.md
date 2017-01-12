@@ -5,7 +5,7 @@ Check for different House modes using the **[House Modes Plugin](https://apps.mi
 ##Home Mode
 
 **Get**
-```
+```lua
 local function isHomeMode()
      local modeID = 43
      local modeType = "urn:micasaverde-com:serviceId:HouseModes1"
@@ -14,7 +14,7 @@ local function isHomeMode()
 end
 ```
 **Set**
-```
+```lua
 local function setHomeMode()
      local modeID = 43
      local modeType = "urn:micasaverde-com:serviceId:HouseModes1"     
@@ -25,7 +25,7 @@ end
 ##Away Mode
 
 **Get**
-```
+```lua
 local function isAwayMode()
      local modeID = 43
      local modeType = "urn:micasaverde-com:serviceId:HouseModes1"
@@ -34,7 +34,7 @@ local function isAwayMode()
 end
 ```
 **Set**
-```
+```lua
 local function setAwayMode()
      local modeID = 43
      local modeType = "urn:micasaverde-com:serviceId:HouseModes1"     
@@ -45,7 +45,7 @@ end
 ##Night Mode
 
 **Get**
-```
+```lua
 local function isNightMode()
      local modeID = 43
      local modeType = "urn:micasaverde-com:serviceId:HouseModes1"
@@ -54,7 +54,7 @@ local function isNightMode()
 end
 ```
 **Set**
-```
+```lua
 local function setNightMode()
      local modeID = 43
      local modeType = "urn:micasaverde-com:serviceId:HouseModes1"     
@@ -65,7 +65,7 @@ end
 ##Vacation Mode
 
 **Get**
-```
+```lua
 local function isVacationMode()
      local modeID = 43
      local modeType = "urn:micasaverde-com:serviceId:HouseModes1"
@@ -74,7 +74,7 @@ local function isVacationMode()
 end
 ```
 **Set**
-```
+```lua
 local function setVacationMode()
      local modeID = 43
      local modeType = "urn:micasaverde-com:serviceId:HouseModes1"     
