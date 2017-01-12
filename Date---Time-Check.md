@@ -3,7 +3,7 @@ Functions to check if current time is in the required range of times
 ***
 
 **Time Range**
-```
+```lua
 local function allowedTime()
      local pStart = "23:00"   -- Start of time period
      local pEnd = "03:00"     -- End of time period
