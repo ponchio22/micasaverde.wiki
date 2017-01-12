@@ -5,16 +5,26 @@ List of functions to turn on/off lights
 **On**
 ``` lua
 local function turnOnKitchenLight()
-     local kitchenLightID = 18
-     local kitchenLightType = "urn:upnp-org:serviceId:SwitchPower1"
-     luup.call_action(kitchenLightType ,"SetTarget",{ newTargetValue="1" },kitchenLightID )
+     luup.call_action("urn:upnp-org:serviceId:SwitchPower1","SetTarget",{ newTargetValue="1" },18)
 end
 ```
 **Off**
 ``` lua
 local function turnOffKitchenLight()
-     local kitchenLightID = 18
-     local kitchenLightType = "urn:upnp-org:serviceId:SwitchPower1"
-     luup.call_action(kitchenLightType ,"SetTarget",{ newTargetValue="0" },kitchenLightID )
+     luup.call_action("urn:upnp-org:serviceId:SwitchPower1","SetTarget",{ newTargetValue="0" },18)
+end
+```
+
+## Living Room
+**On**
+``` lua
+local function turnOnLivingRoomLight()
+     luup.call_action("urn:upnp-org:serviceId:SwitchPower1","SetTarget",{ newTargetValue="1" },17)
+end
+```
+**Off**
+``` lua
+local function turnOffLivingRoomLight()
+     luup.call_action("urn:upnp-org:serviceId:SwitchPower1","SetTarget",{ newTargetValue="0" },17)
 end
 ```
